@@ -1,51 +1,93 @@
+# 🏛️ WISP Control - Sistema de Gestión
+
 <p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+  <img src="https://nestjs.com/img/logo-small.svg" width="120" alt="NestJS Logo" />
 </p>
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
-
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
+<p align="center">
+  <a href="#-descripción">Descripción</a> •
+  <a href="#-características">Características</a> •
+  <a href="#-tecnologías">Tecnologías</a> •
+  <a href="#-instalación">Instalación</a> •
+  <a href="#-configuración">Configuración</a> •
+  <a href="#-uso">Uso</a> •
+  <a href="#-api">API</a> •
+  <a href="#-desarrollo">Desarrollo</a>
 </p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+---
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## 📋 Descripción
 
-## 📚 Documentación
+**WISP Control** es un sistema de gestión que proporciona funcionalidades de autenticación, gestión
+de usuarios y administración de recibos. El sistema está construido con NestJS y utiliza una
+arquitectura modular escalable.
 
-Este proyecto incluye una configuración completa de herramientas de desarrollo:
+### 🎯 Objetivos del Sistema
 
-- **ESLint** - Análisis estático de código TypeScript
-- **Prettier** - Formateo automático de código
-- **Husky** - Git hooks para calidad de código
-- **Commitlint** - Validación de formato de commits
-- **VS Code** - Configuración optimizada para desarrollo
+- **Autenticación segura** con JWT y roles de usuario
+- **Gestión de usuarios** con perfiles completos
+- **Administración de recibos de servicio**
+- **API RESTful** con documentación automática
+- **Arquitectura escalable** y mantenible
 
-### 📖 Guías Disponibles
+---
 
-- **[Guía de Desarrollo](./docs/DEVELOPMENT_GUIDE.md)** - Documentación completa
-- **[Guía Rápida](./docs/QUICK_REFERENCE.md)** - Referencia diaria
-- **[Convenciones de Commits](./docs/COMMIT_CONVENTIONS.md)** - Formato de commits
-- **[Documentación](./docs/README.md)** - Índice de documentación
+## ✨ Características
 
-## Requisitos
+### 🔐 Autenticación y Autorización
+
+- **JWT (JSON Web Tokens)** para autenticación stateless
+- **Refresh tokens** para renovación automática de sesiones
+- **Sistema de roles** (admin, super-user, user)
+- **Guards personalizados** para protección de rutas
+- **Decoradores** para simplificar la autenticación
+
+### 👥 Gestión de Usuarios
+
+- **Perfiles completos** con información personal e institucional
+- **Validación robusta** de datos con class-validator
+- **Estados de usuario** (activo/inactivo)
+
+### 🛠️ Herramientas de Desarrollo
+
+- **ESLint** - Análisis estático de código
+- **Prettier** - Formateo automático
+- **Husky** - Git hooks para calidad
+- **Commitlint** - Validación de commits
+- **Jest** - Testing unitario y e2e
+- **Swagger** - Documentación automática
+
+---
+
+## 🚀 Tecnologías
+
+### Backend
+
+- **[NestJS](https://nestjs.com/)** - Framework Node.js progresivo
+- **[TypeScript](https://www.typescriptlang.org/)** - Tipado estático
+- **[TypeORM](https://typeorm.io/)** - ORM para TypeScript
+- **[SQL Server](https://www.microsoft.com/en-us/sql-server)** - Base de datos
+- **[JWT](https://jwt.io/)** - Autenticación
+- **[Passport](http://www.passportjs.org/)** - Estrategias de autenticación
+
+### Herramientas de Desarrollo
+
+- **[ESLint](https://eslint.org/)** - Linter
+- **[Prettier](https://prettier.io/)** - Formateador
+- **[Husky](https://typicode.github.io/husky/)** - Git hooks
+- **[Jest](https://jestjs.io/)** - Testing
+- **[Swagger](https://swagger.io/)** - Documentación API
+
+---
+
+## 📦 Instalación
+
+### Prerrequisitos
 
 - **Node.js**: v22.18.0 (especificado en `.nvmrc`)
 - **npm**: v10.0.0 o superior
+- **SQL Server**: Instancia configurada y accesible
 
 ### Usando nvm (recomendado)
 
@@ -58,87 +100,332 @@ nvm use
 node --version
 ```
 
-## Project setup
+### Instalación del proyecto
 
 ```bash
-$ npm install
+# Clonar el repositorio
+git clone <repository-url>
+cd wisp-control
+
+# Instalar dependencias
+npm install
+
+# Configurar variables de entorno
+cp .env-example .env
+# Editar .env con tus configuraciones
 ```
 
-## Compile and run the project
+---
+
+## ⚙️ Configuración
+
+### Variables de Entorno
+
+Crea un archivo `.env` basado en `.env-example`:
+
+```env
+# Configuración de la aplicación
+NODE_ENV=development
+PORT=3000
+
+# Configuración de base de datos
+MSSQL_HOST=localhost
+MSSQL_PORT=1433
+MSSQL_DB=tu_base_de_datos
+MSSQL_USER=tu_usuario
+MSSQL_PASSWORD=tu_contraseña
+
+# Configuración de autenticación
+JWT_SECRET=tu_secreto_jwt_muy_seguro_de_al_menos_32_caracteres
+JWT_EXPIRES_IN=15m
+JWT_REFRESH_EXPIRES_IN=7d
+
+# Configuración CORS
+CORS_ORIGINS=http://localhost:3000,https://tu-dominio.com
+
+# Versión de API
+API_VERSION=v1
+```
+
+---
+
+## 🚀 Uso
+
+### Desarrollo
 
 ```bash
-# development
-$ npm run start
+# Modo desarrollo con hot-reload
+npm run start:dev
 
-# watch mode
-$ npm run start:dev
+# Modo debug
+npm run start:debug
 
-# production mode
-$ npm run start:prod
+# Verificar código
+npm run code:check
+
+# Formatear código
+npm run code:fix
 ```
 
-## Run tests
+### Producción
 
 ```bash
-# unit tests
-$ npm run test
+# Construir la aplicación
+npm run build
 
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
+# Ejecutar en producción
+npm run start:prod
 ```
 
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can
-take to ensure it runs as efficiently as possible. Check out the
-[deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out
-[Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau
-makes deployment straightforward and fast, requiring just a few simple steps:
+### Testing
 
 ```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
+# Tests unitarios
+npm run test
+
+# Tests e2e
+npm run test:e2e
+
+# Coverage
+npm run test:cov
+
+# Tests en modo watch
+npm run test:watch
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building
-features rather than managing infrastructure.
+---
 
-## Resources
+## 📚 API
 
-Check out a few resources that may come in handy when working with NestJS:
+### Documentación Swagger
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video
-  [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few
-  clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using
-  [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official
-  [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and
-  [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official
-  [Jobs board](https://jobs.nestjs.com).
+Una vez iniciada la aplicación, la documentación interactiva estará disponible en:
 
-## Support
+```
+http://localhost:3000/api/v1
+```
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the
-amazing backers. If you'd like to join them, please
-[read more here](https://docs.nestjs.com/support).
+### Endpoints Principales
 
-## Stay in touch
+#### 🔐 Autenticación (`/api/v1/auth`)
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+| Método | Endpoint        | Descripción      | Autenticación |
+| ------ | --------------- | ---------------- | ------------- |
+| `POST` | `/login`        | Iniciar sesión   | No            |
+| `POST` | `/refresh`      | Renovar token    | No            |
+| `GET`  | `/check-status` | Verificar estado | Sí            |
 
-## License
+#### 👥 Usuarios (`/api/v1/auth/users`)
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+| Método   | Endpoint   | Descripción        | Autenticación |
+| -------- | ---------- | ------------------ | ------------- |
+| `GET`    | `/`        | Listar usuarios    | Sí (Admin)    |
+| `GET`    | `/profile` | Perfil del usuario | Sí            |
+| `POST`   | `/`        | Crear usuario      | Sí (Admin)    |
+| `PUT`    | `/profile` | Actualizar perfil  | Sí            |
+| `DELETE` | `/:id`     | Eliminar usuario   | Sí (Admin)    |
+
+### Autenticación
+
+Para endpoints protegidos, incluye el token JWT en el header:
+
+```http
+Authorization: Bearer <tu_token_jwt>
+```
+
+### Ejemplos de Uso
+
+#### Login
+
+```bash
+curl -X POST http://localhost:3000/api/v1/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{
+    "dni": "12345678",
+    "password": "tu_contraseña"
+  }'
+```
+
+#### Obtener perfil
+
+```bash
+curl -X GET http://localhost:3000/api/v1/auth/users/profile \
+  -H "Authorization: Bearer <tu_token>"
+```
+
+---
+
+## 🛠️ Desarrollo
+
+### Estructura del Proyecto
+
+```
+src/
+├── common/                 # Utilidades comunes
+│   ├── filters/           # Filtros globales
+│   ├── interceptors/      # Interceptores
+│   └── transformers/      # Transformadores
+├── config/                # Configuración
+│   ├── database.config.ts # Configuración DB
+│   └── env.validation.ts  # Validación de env
+├── modules/               # Módulos de la aplicación
+│   ├── auth/             # Autenticación y usuarios
+└── main.ts               # Punto de entrada
+```
+
+### Convenciones de Código
+
+#### Commits
+
+Seguimos [Conventional Commits](https://www.conventionalcommits.org/):
+
+```bash
+# Formato: tipo(scope): descripción
+feat(auth): agregar validación de DNI
+fix(api): corregir error en endpoint de usuarios
+docs(readme): actualizar instrucciones de instalación
+```
+
+#### Estructura de Módulos
+
+Cada módulo sigue esta estructura:
+
+```
+modules/nombre-modulo/
+├── dto/                   # Data Transfer Objects
+├── entities/              # Entidades de base de datos
+├── interfaces/            # Interfaces TypeScript
+├── decorators/            # Decoradores personalizados
+├── guards/                # Guards de autorización
+├── strategies/            # Estrategias de autenticación
+├── types/                 # Tipos TypeScript
+├── nombre-modulo.controller.ts
+├── nombre-modulo.service.ts
+└── nombre-modulo.module.ts
+```
+
+### Scripts Disponibles
+
+```bash
+# Desarrollo
+npm run start:dev          # Iniciar en modo desarrollo
+npm run start:debug        # Iniciar en modo debug
+
+# Calidad de código
+npm run lint               # Ejecutar ESLint
+npm run lint:check         # Verificar sin corregir
+npm run format             # Formatear con Prettier
+npm run format:check       # Verificar formato
+npm run code:check         # Verificar todo el código
+npm run code:fix           # Corregir todo automáticamente
+
+# Testing
+npm run test               # Tests unitarios
+npm run test:watch         # Tests en modo watch
+npm run test:cov           # Coverage
+npm run test:e2e           # Tests e2e
+
+# Build
+npm run build              # Construir aplicación
+npm run build:check        # Verificar sin construir
+```
+
+### Git Hooks
+
+El proyecto incluye hooks de Git configurados con Husky:
+
+- **pre-commit**: Ejecuta linting y formateo automático
+- **commit-msg**: Valida el formato de los commits
+
+### VS Code
+
+El proyecto incluye configuración optimizada para VS Code:
+
+- **Configuración de ESLint** integrada
+- **Formateo automático** con Prettier
+- **Snippets** personalizados
+- **Configuración de debugging**
+
+---
+
+## 🧪 Testing
+
+### Configuración
+
+El proyecto utiliza Jest para testing con las siguientes configuraciones:
+
+- **Tests unitarios**: `*.spec.ts`
+- **Tests e2e**: `test/*.e2e-spec.ts`
+- **Coverage**: Generado en `coverage/`
+
+### Ejecutar Tests
+
+```bash
+# Todos los tests
+npm run test
+
+# Tests específicos
+npm run test -- --testNamePattern="AuthService"
+
+# Tests con coverage
+npm run test:cov
+
+# Tests e2e
+npm run test:e2e
+```
+
+---
+
+## 🚀 Despliegue
+
+### Preparación para Producción
+
+1. **Configurar variables de entorno** de producción
+2. **Construir la aplicación**:
+   ```bash
+   npm run build
+   ```
+3. **Verificar la construcción**:
+   ```bash
+   npm run build:check
+   ```
+
+### Variables de Entorno de Producción
+
+```env
+NODE_ENV=production
+PORT=3000
+MSSQL_HOST=tu_servidor_db
+MSSQL_DB=tu_base_datos_prod
+JWT_SECRET=secreto_muy_seguro_produccion
+CORS_ORIGINS=https://tu-dominio.com
+```
+
+---
+
+## 📝 Changelog
+
+### v1.0.0
+
+- ✅ Sistema de autenticación JWT
+- ✅ Gestión de usuarios con roles
+- ✅ Documentación Swagger
+- ✅ Testing unitario y e2e
+- ✅ Herramientas de desarrollo configuradas
+
+---
+
+## 🤝 Contribución
+
+1. **Fork** el proyecto
+2. **Crea** una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. **Commit** tus cambios (`git commit -m 'feat: add some AmazingFeature'`)
+4. **Push** a la rama (`git push origin feature/AmazingFeature`)
+5. **Abre** un Pull Request
+
+### Guías de Contribución
+
+- Sigue las convenciones de commits
+- Asegúrate de que todos los tests pasen
+- Mantén la cobertura de tests alta
+- Documenta los cambios importantes
